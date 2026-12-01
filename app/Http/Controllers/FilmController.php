@@ -124,4 +124,23 @@ class FilmController extends Controller
         }
         return view("films.list", ["films" => $films_filtered, "title" => $title]);
     }
+
+    public function sortFilmsByYearDesc() {
+        $films_sorted = [];
+
+        $title = "Listado de las pelis ordenadas por año (descendente)";
+        $films = FilmController::readFilms();
+
+        usort($films, 
+            function ($a, $b) {
+                return $b['year'] <=> $a['year'];   
+            }
+        );
+
+        foreach ($films as $film) {
+            $films_sorted[] = $film;
+        }
+
+        return view("films.list", ["films" => $films_sorted, "title" => $title]);
+    }
 }
