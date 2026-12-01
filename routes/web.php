@@ -27,6 +27,7 @@ Route::middleware('year')->group(function() {
         Route::get('films/{year?}/{genre?}',[FilmController::class, "listFilms"])->name('listFilms');
         Route::get('filmsYear/{year?}',[FilmController::class, "listFilmsByYear"])->name('filmsYear');
         Route::get('filmsGenre/{genre?}',[FilmController::class, "listFilmsByGenre"])->name('filmsGenre');
+        Route::get('sortFilms',[FilmController::class, "sortFilmsByYearDesc"])->name('sortFilmsDesc');
     });
 });
 
