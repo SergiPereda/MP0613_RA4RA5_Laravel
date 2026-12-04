@@ -28,6 +28,7 @@ Route::middleware('year')->group(function() {
         Route::get('filmsYear/{year?}',[FilmController::class, "listFilmsByYear"])->name('filmsYear');
         Route::get('filmsGenre/{genre?}',[FilmController::class, "listFilmsByGenre"])->name('filmsGenre');
         Route::get('sortFilms',[FilmController::class, "sortFilmsByYearDesc"])->name('sortFilmsDesc');
+        Route::get('countFilms',[FilmController::class, "numOfFilms"])->name('countFilms');
     });
 });
 

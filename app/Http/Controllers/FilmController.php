@@ -143,4 +143,20 @@ class FilmController extends Controller
 
         return view("films.list", ["films" => $films_sorted, "title" => $title]);
     }
+
+    public function numOfFilms() {
+
+        $title = "Número de películas registradas";
+        $films = FilmController::readFilms();
+
+        $counter = 0;
+
+        foreach ($films as $film) {
+            $counter++;
+        }
+
+
+
+        return view("films.count", ["films" => $counter, "title" => $title]);
+    }
 }
