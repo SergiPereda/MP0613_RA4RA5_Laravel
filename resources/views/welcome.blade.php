@@ -1,18 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
+@extends('master')
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Movies List</title>
+@section('title','Welcome')
 
-    <!-- Add Bootstrap CSS link -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
-
-    <!-- Include any additional stylesheets or scripts here -->
-</head>
-
-<body class="container">
+@section('content')
 
     <h1 class="mt-4">Lista de Peliculas</h1>
     <ul>
@@ -48,6 +38,4 @@
 
     <!-- Include any additional HTML or Blade directives here -->
 
-</body>
-
-</html>
+@endsection
